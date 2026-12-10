@@ -36,6 +36,10 @@ gemini extensions install https://github.com/abhibotsx/seed-plugin
 **Any MCP client:** add a remote (Streamable HTTP) server with URL `https://seed.abhibots.com/mcp`.
 OAuth discovery is automatic.
 
+> **Using Cursor, Windsurf, VS Code or Claude Desktop, or want local-only/offline mode?** Use
+> **[seed-protocol-mcp](https://github.com/abhibotsx/seed-protocol-mcp)** (`npx seed-protocol-mcp setup`).
+> It is the full connector with hybrid sync and history import. Both connect to the same soul.
+
 ## Free and paid
 
 Start free with one soul plus memory and notes within the free limits. Paid plans on

@@ -22,7 +22,7 @@ claude plugin install seed@seed-plugin
 ```
 A browser window opens to sign in to SEED. Then run `/seed-start`.
 
-**Codex**
+**Codex** (untested: the manifest follows the Codex plugin format, but it has not been verified on a real install yet)
 ```sh
 codex plugin marketplace add abhibotsx/seed-plugin
 codex plugin add seed@seed-plugin

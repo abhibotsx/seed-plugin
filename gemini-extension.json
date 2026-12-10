@@ -2,6 +2,10 @@
   "name": "seed",
   "version": "0.1.0",
   "description": "Give your coding agent a soul: persistent memory, personality and knowledge across sessions and models. Powered by SEED Protocol.",
-  "mcpServers": { "seed": { "httpUrl": "https://seed.abhibots.com/mcp" } },
-  "contextFileName": "plugin/skills/seed-memory/SKILL.md"
+  "mcpServers": {
+    "seed": {
+      "httpUrl": "https://seed.abhibots.com/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
 }

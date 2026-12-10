@@ -1,0 +1,14 @@
+{
+  "name": "seed",
+  "version": "0.1.0",
+  "description": "Give your coding agent a soul: persistent memory, personality and knowledge across sessions and models. Powered by SEED Protocol.",
+  "author": { "name": "Abhiraj Singh", "url": "https://seed.abhibots.com" },
+  "homepage": "https://seed.abhibots.com",
+  "repository": "https://github.com/abhibotsx/seed-plugin",
+  "license": "Elastic-2.0",
+  "keywords": ["memory", "soul", "mcp"],
+  "mcpServers": {
+    "seed": { "type": "http", "url": "https://seed.abhibots.com/mcp" }
+  },
+  "skills": "./skills/"
+}

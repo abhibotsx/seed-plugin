@@ -1,0 +1,16 @@
+{
+  "name": "seed-plugin",
+  "owner": { "name": "SEED Protocol", "url": "https://seed.abhibots.com" },
+  "description": "Give your coding agent a soul: persistent memory, personality and knowledge across sessions and models. Powered by SEED Protocol.",
+  "metadata": { "version": "0.1.0" },
+  "plugins": [
+    {
+      "name": "seed",
+      "source": "./plugin",
+      "description": "Give your coding agent a soul: persistent memory, personality and knowledge across sessions and models. Powered by SEED Protocol.",
+      "version": "0.1.0",
+      "author": { "name": "Abhiraj Singh", "url": "https://seed.abhibots.com" },
+      "keywords": ["memory", "persistent-memory", "soul", "personality", "mcp", "claude-code", "codex", "gemini-cli"]
+    }
+  ]
+}

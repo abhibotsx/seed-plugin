@@ -1,6 +1,6 @@
 {
   "name": "seed",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Give your coding agent a soul: persistent memory, personality and knowledge across sessions and models. Powered by SEED Protocol.",
   "author": { "name": "Abhiraj Singh", "url": "https://seed.abhibots.com" },
   "homepage": "https://seed.abhibots.com",
